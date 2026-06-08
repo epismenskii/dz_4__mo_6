@@ -6,6 +6,7 @@ const CreateNewProduct = () => {
 
     const [title, setTtile] = useState('')
     const [description, setDescription] = useState('')
+    const [price, setPrice] = useState('')
 
     const { mutate, isPending } = useCreateProductMutation()
 
@@ -13,12 +14,13 @@ const CreateNewProduct = () => {
       if(!title || !description) return
         mutate({
             title,
-            description
-            
+            description,
+            price
         }, {
           onSuccess: () => {
             setTtile(''),
             setDescription('')
+            setPrice('')
           }
         })
     }
@@ -27,6 +29,7 @@ const CreateNewProduct = () => {
     <div className='inputContainer'>
         <input placeholder='Title' type="text" value={title} onChange={e => setTtile(e.target.value)}/>
         <input placeholder='Description' type="text" value={description} onChange={e => setDescription(e.target.value)}/>
+        <input placeholder='price' type="number" value={price} onChange={e => setPrice(e.target.value)}/>
         <button className='createBtn' onClick={onCreate} disabled={isPending}>Create product</button>
     </div>
   )
