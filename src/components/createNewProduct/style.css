@@ -1,0 +1,26 @@
+.inputContainer {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+input {
+    font-size: 20px;
+    border: none;
+    background-color: #e5e5e5;
+    border-radius: 6px;
+    padding: 5px 10px;
+    color: black;
+}
+
+.createBtn {
+    font-size: 20px;
+    border: none;
+    background-color: hsl(113, 73%, 68%);
+    border-radius: 6px;
+    padding: 5px 10px;
+    color: black;
+    cursor: pointer;
+}
